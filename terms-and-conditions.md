@@ -2,7 +2,7 @@
 
 **Effective date: December 25, 2026**
 
-These Terms of Service ("Terms") govern your use of the Sudoku Game mobile application (the "App"), provided by Prajwal Darekar ("Developer," "we," "us," or "our"). By installing or using the App, you agree to these Terms and our [Privacy Policy](privacy-policy.md).
+These Terms of Service ("Terms") govern your use of the Sudoku Game mobile application (the "App"), provided by Sudoku Game ("we," "us," or "our"). By installing or using the App, you agree to these Terms and our [Privacy Policy](privacy-policy.md).
 
 ## 1. Eligibility
 

@@ -2,7 +2,7 @@
 
 **Effective date: December 25, 2026**
 
-This Privacy Policy explains how Prajwal Darekar ("we," "us," or "our") collects, uses, stores, and shares information when you use the Sudoku Game mobile application (the "App"). By using the App, you acknowledge this policy.
+This Privacy Policy explains how Sudoku Game ("we," "us," or "our") collects, uses, stores, and shares information when you use the Sudoku Game mobile application (the "App"). By using the App, you acknowledge this policy.
 
 ## 1. Information stored on your device
 
