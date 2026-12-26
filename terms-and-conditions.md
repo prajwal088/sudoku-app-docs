@@ -2,7 +2,7 @@
 
 **Effective date: [EFFECTIVE DATE]**
 
-These Terms of Service ("Terms") are an agreement between you and [LEGAL NAME OF DEVELOPER], [POSTAL ADDRESS] ("we," "us," or "our") for the use of the Sudoku Game mobile application (the "App"). They are an electronic record under the Information Technology Act, 2000 and need no physical signature. By accepting them in the App you agree to them. Our [Privacy Policy](privacy-policy.md) explains how we handle personal data.
+These Terms of Service ("Terms") are an agreement between you and [LEGAL NAME OF DEVELOPER], [POSTAL ADDRESS] ("we," "us," or "our") for the use of the Sudoku Game mobile application (the "App"). They are an electronic record under the Information Technology Act, 2000 and need no physical signature. In the sections on disclaimers, liability and indemnity, "we" also includes our owners, directors, partners, employees and contractors. By accepting these Terms in the App you agree to them. Our [Privacy Policy](privacy-policy.md) explains how we handle personal data.
 
 ## 1. Eligibility
 
@@ -15,6 +15,8 @@ We give you a limited, personal, non-exclusive, non-transferable and revocable l
 ## 3. The game
 
 The App is a single-player Sudoku puzzle game with a level campaign, stars, hints, statistics and player names. It is an online social game, not an online money game: you cannot stake money or anything of value, and you cannot win money, prizes or anything with cash value.
+
+The App is for entertainment. We do not promise any educational, mental or health benefit. You are responsible for your device and for any internet or data charges.
 
 Progress, hints and preferences are stored mainly on your device and may not survive reinstalling or changing devices. The private online copy of your high scores is not a cloud save or restore service.
 
@@ -30,7 +32,7 @@ You receive a generated name and may choose another that meets the App's rules. 
 - threaten the unity, integrity, security or sovereignty of India, public order or friendly relations with other countries; or
 - contain malicious code or otherwise break any law.
 
-We may reject, change or remove a name that breaks these rules. To report a name, write to the Grievance Officer.
+You are responsible for the name you choose. We do not approve it in advance, and allowing it does not mean we endorse it. We may reject, change or remove a name that breaks these rules. To report a name, write to the Grievance Officer.
 
 You also agree not to cheat or use bots, scripts or modified copies of the App; submit false scores or purchases; reserve names by automated means; or access another player's data or our systems without permission.
 
@@ -39,6 +41,8 @@ You also agree not to cheat or use bots, scripts or modified copies of the App; 
 - Hint packs are optional, one-time, consumable in-app purchases. There are no subscriptions.
 - The total price, including applicable taxes, is shown by Google Play before you confirm. Google Play processes the payment and its terms apply.
 - Hints are for use in the App only. They have no cash value and cannot be transferred, sold or exchanged.
+- Hints obtained through fraud, an exploit, a modified App or a refunded or reversed payment are not validly yours, and we may remove them or refuse to credit them.
+- We never charge you without your confirmation in Google Play.
 - Offers marked "Limited" may be bought only the number of times stated on the offer.
 - Purchased hints are stored on your device. **Deleting the App's data, using "Delete All Game Data" or reinstalling loses unused hints, and they cannot be restored.**
 
@@ -52,7 +56,7 @@ Usage analytics, crash reporting and performance monitoring are off until you sw
 
 ## 8. Intellectual property
 
-The App, its puzzles, level design, software, graphics, sounds and text belong to us or our licensors and are protected by law. We do not claim ownership of the rules of Sudoku. If you believe something in the App infringes your rights, write to the Grievance Officer with details of the work and your right in it.
+The App, its puzzles, level design, software, graphics, sounds and text belong to us or our licensors and are protected by law. We do not claim ownership of the rules of Sudoku. The App's name, logo and branding may not be used without our written permission. If you send us ideas or feedback, we may use them without payment or obligation to you. If you believe something in the App infringes your rights, write to the Grievance Officer with details of the work and your right in it.
 
 ## 9. Third-party services
 
@@ -76,21 +80,21 @@ The App is provided "as is" and "as available." To the extent the law allows, we
 
 ## 14. Limitation of liability
 
-To the extent the law allows, we are not liable for indirect, incidental or consequential loss, including lost profits or lost game progress. Our total liability for claims relating to the App is limited to the greater of the amount you paid for in-app purchases in the 12 months before the claim arose, or ₹500.
+To the extent the law allows, we are not liable for indirect, incidental or consequential loss, including lost profits, lost data, lost game progress or damage to a device that we did not cause through negligence. Our total liability for claims relating to the App is limited to the greater of the amount you paid for in-app purchases in the 12 months before the claim arose, or ₹500.
 
 These limits do not apply to death or personal injury caused by negligence, fraud, wilful misconduct, a breach of our data protection obligations to the extent liability cannot be limited, or any other liability that the law does not allow us to limit.
 
 ## 15. Indemnity
 
-To the extent the law allows, you will compensate us for reasonable losses caused by your unlawful use of the App or your deliberate breach of these Terms.
+To the extent the law allows, you will compensate us for reasonable losses, costs and third-party claims caused by your unlawful use of the App, your deliberate breach of these Terms, or a name or other material you submit that infringes another person's rights.
 
 ## 16. Changes to these Terms
 
-We may revise these Terms. We will change the effective date and, for important changes, show a notice in the App and ask you to accept again. If you do not agree, stop using the App. We will remind users of these Terms and the Privacy Policy as the law requires.
+We may revise these Terms. Changes do not apply to disputes that arose before them. We will change the effective date and, for important changes, show a notice in the App and ask you to accept again. If you do not agree, stop using the App. We will remind users of these Terms and the Privacy Policy as the law requires.
 
 ## 17. Governing law and disputes
 
-Indian law governs these Terms. Please contact us first so we can try to resolve a dispute. Courts in [CITY, STATE], India have jurisdiction, without affecting your right to approach a consumer commission or other authority that the law allows.
+Indian law governs these Terms. Please contact us first and allow 30 days to resolve a dispute informally, unless you need urgent relief. Courts in [CITY, STATE], India have jurisdiction, without affecting your right to approach a consumer commission or other authority that the law allows.
 
 ## 18. General
 

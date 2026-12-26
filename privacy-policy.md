@@ -79,6 +79,8 @@ You may withdraw consent at any time: switch off usage sharing in Settings, or d
 
 If you use the share button or open a link, the app or website you choose applies its own policy.
 
+We collect only what the features above need. We do not sell, rent or trade personal data, or use it for advertising.
+
 ## 6. Where data is processed
 
 Google may process data outside India. Firebase Authentication processes data in the United States; other Firebase services may use Google data centres in any country. We will follow any restriction the Government of India places on transfers.
@@ -125,7 +127,7 @@ In India, a child is anyone under 18. If you are under 18, a parent or legal gua
 
 ## 11. Security
 
-We use encrypted connections, Firebase security rules and App Check to protect data. No system is completely secure. If a personal data breach affects you, we will inform you and the competent authorities as the law requires. Do not put personal or sensitive information in your player name.
+We use encrypted connections, Firebase security rules and App Check to protect data. No system is completely secure, and to the extent the law allows we are not responsible for events beyond our reasonable control. Keep your device secure; anyone who can use it may be able to see or delete your game data. If a personal data breach affects you, we will inform you and the competent authorities as the law requires. Do not put personal or sensitive information in your player name.
 
 ## 12. Changes to this policy
 
