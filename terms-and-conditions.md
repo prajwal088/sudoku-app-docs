@@ -1,110 +1,105 @@
 # Terms of Service
 
-**Effective date: December 25, 2026**
+**Effective date: [EFFECTIVE DATE]**
 
-These Terms of Service ("Terms") govern your use of the Sudoku Game mobile application (the "App"), provided by Sudoku Game ("we," "us," or "our"). By installing or using the App, you agree to these Terms and our [Privacy Policy](privacy-policy.md).
+These Terms of Service ("Terms") are an agreement between you and [LEGAL NAME OF DEVELOPER], [POSTAL ADDRESS] ("we," "us," or "our") for the use of the Sudoku Game mobile application (the "App"). They are an electronic record under the Information Technology Act, 2000 and need no physical signature. By accepting them in the App you agree to them. Our [Privacy Policy](privacy-policy.md) explains how we handle personal data.
 
 ## 1. Eligibility
 
-You must be legally able to enter into these Terms in your jurisdiction. If you are under an applicable age of digital consent, obtain the permission of a parent or legal guardian. The App is a general puzzle game and is not directed to collect personal information from children.
+You may accept these Terms if you are at least 18. If you are under 18, your parent or legal guardian must read and accept them for you, supervise your use and approve any purchase. The parent or guardian is responsible for that use.
 
-## 2. License
+## 2. Licence
 
-Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable, and revocable license to install and use the App for lawful entertainment and personal, non-commercial purposes.
+We give you a limited, personal, non-exclusive, non-transferable and revocable licence to install and use the App for personal, non-commercial entertainment. You may not copy, modify, reverse engineer, decompile, distribute, sell, rent or sublicense the App, or create works derived from it, except where the law allows it.
 
-You may not copy, modify, reverse engineer, decompile, distribute, sell, rent, sublicense, or create derivative works from the App, except where applicable law does not permit such restriction. You may not interfere with Firebase, App Check, Google Play, leaderboards or scores, or other App services.
+## 3. The game
 
-## 3. Gameplay and progress
+The App is a single-player Sudoku puzzle game with a level campaign, stars, hints, statistics and player names. It is an online social game, not an online money game: you cannot stake money or anything of value, and you cannot win money, prizes or anything with cash value.
 
-The App provides Sudoku puzzles and a campaign with levels, stars, hints, statistics, and optional player names. Progress, hints, and preferences are primarily stored on your device and may not transfer after reinstalling or changing devices.
+Progress, hints and preferences are stored mainly on your device and may not survive reinstalling or changing devices. The private online copy of your high scores is not a cloud save or restore service.
 
-Optional cloud features may keep a private copy of high scores and an account profile under an anonymous Firebase account. Cloud data is not a cloud-save or restore service. We do not guarantee delivery or recovery of local or cloud data, and we may reset, modify, or withdraw cloud features for maintenance or security reasons.
+## 4. Player names and conduct
 
-## 4. Player names
+You receive a generated name and may choose another that meets the App's rules. Names are given on a first-come, first-served basis. A name or other material you submit must not:
 
-Each player receives a generated name and may choose a custom name that meets the App's rules. Names must follow the App's format and cannot contain prohibited or offensive language.
+- belong to or impersonate another person, or infringe any trademark, copyright or other right;
+- be obscene, pornographic, sexually explicit, harmful to children, or invasive of another's privacy;
+- be abusive, hateful, harassing, or discriminatory on grounds such as religion, caste, race, gender or nationality;
+- promote gambling, money laundering, violence or anything unlawful;
+- mislead or deceive, or contain false information intended to cause harm;
+- threaten the unity, integrity, security or sovereignty of India, public order or friendly relations with other countries; or
+- contain malicious code or otherwise break any law.
 
-Name reservations are subject to availability and are enforced on a first-come, first-served basis. We may reject, replace, or remove names that violate these Terms or the App's rules. A reinstall or deletion of App data may cause the local identity and reserved name to change or become unavailable.
+We may reject, change or remove a name that breaks these rules. To report a name, write to the Grievance Officer.
 
-You may not impersonate another person, claim a name you do not have the right to use, or use automated means to reserve names.
+You also agree not to cheat or use bots, scripts or modified copies of the App; submit false scores or purchases; reserve names by automated means; or access another player's data or our systems without permission.
 
 ## 5. Purchases
 
-The App offers optional consumable hint packs through Google Play Billing. All purchases are processed by Google; these Terms do not replace Google Play's terms or refund policies.
+- Hint packs are optional, one-time, consumable in-app purchases. There are no subscriptions.
+- The total price, including applicable taxes, is shown by Google Play before you confirm. Google Play processes the payment and its terms apply.
+- Hints are for use in the App only. They have no cash value and cannot be transferred, sold or exchanged.
+- Offers marked "Limited" may be bought only the number of times stated on the offer.
+- Purchased hints are stored on your device. **Deleting the App's data, using "Delete All Game Data" or reinstalling loses unused hints, and they cannot be restored.**
 
-Prices and payment methods are shown in Google Play before purchase. Purchasing hints grants an in-App consumable balance and does not confer ownership of the App or unlock any perpetual digital service. Hints and purchase history may be lost if App data is deleted or the App is reinstalled.
+## 6. Cancellations and refunds
 
-Refunds are handled by Google Play and applicable law. Unauthorized, modified, or fraudulent purchases may be rejected. We do not guarantee store catalog availability, because products or billing can be unavailable, removed, or delayed.
+Hints are delivered immediately, so a completed purchase cannot normally be cancelled. Refunds are available under Google Play's refund policy and wherever Indian law requires one. If you paid and did not receive your hints, or the pack was defective or not as described, email us with your Google Play order ID. We will deliver the hints or help you obtain a refund. Nothing in these Terms limits your rights under the Consumer Protection Act, 2019.
 
-## 6. Optional analytics
+## 7. Optional usage sharing
 
-Firebase Analytics, Crashlytics, and Performance Monitoring are disabled until you separately enable "Share anonymous usage data" and accept the current Terms and Privacy Policy. You may disable this setting later.
-
-Cloud player-name, high-score-sync, Remote Config, and security features are separate from analytics and may require acceptance of these Terms and this policy before use.
-
-## 7. Acceptable use
-
-You agree not to:
-
-- use the App for unlawful purposes;
-- exploit bugs, scripts, modified clients, rooted or jailbroken devices, or automated tools;
-- abuse Firebase, player-name, purchase, or score features;
-- attempt to access another player's private data or the App's backend without authorization;
-- submit false scores or fraudulent purchases; or
-- upload or transmit malicious code or harmful content through the App.
-
-We may prevent access to an App feature, remove data, or restrict a device or account when we reasonably believe these Terms or applicable rules are violated.
+Usage analytics, crash reporting and performance monitoring are off until you switch on "Share anonymous usage data". You can switch it off at any time. It is not a condition of playing.
 
 ## 8. Intellectual property
 
-The App, puzzles, level design, software, graphics, sounds, names, trademarks, and documentation are owned by us or our licensors and are protected by intellectual-property laws. "Sudoku" is a game format, and these Terms do not claim ownership of the Sudoku rules themselves.
+The App, its puzzles, level design, software, graphics, sounds and text belong to us or our licensors and are protected by law. We do not claim ownership of the rules of Sudoku. If you believe something in the App infringes your rights, write to the Grievance Officer with details of the work and your right in it.
 
 ## 9. Third-party services
 
-The App relies on Google Play Billing and Google Firebase services, which have their own terms and policies. We are not responsible for the availability or conduct of third-party services, store policies, payment providers, or external websites linked by the App.
-
-Google and Firebase may use and process information as described in their terms and in our Privacy Policy.
+The App relies on Google Play and Google Firebase, which have their own terms. To the extent the law allows, we are not responsible for failures of third-party services or for external websites.
 
 ## 10. Updates and availability
 
-We may update, change, suspend, or discontinue all or part of the App at any time. Features and campaigns may become available or unavailable between releases. We may also correct errors or add or remove puzzles, packs, promotions, and cloud features.
-
-Updates may be required to continue using the App. Where we update these Terms or the Privacy Policy materially, we may show the updated documents again and ask for renewed acceptance.
+We may update the App, fix errors, and add, change or withdraw features. Updates may be needed to keep using it. If we withdraw a paid feature or close the App, we will try to give at least 30 days' notice in the App, and this does not affect any refund the law requires.
 
 ## 11. Data deletion
 
-You may use "Delete All Game Data" in Settings. When the App can reach the server, deletion first removes the registered cloud profile and name and then removes local game data. If an internet connection or server access is unavailable, local data may remain undeleted.
+You can delete your data in Settings or by email, as described in the Privacy Policy.
 
-Uninstalling or clearing App data does not necessarily remove previously submitted Firebase or Google Play records. Purchase history and previously processed analytics data may remain with Google.
+## 12. Suspension and termination
 
-## 12. Disclaimer
+You may stop using the App at any time. We may remove a name, restrict online features or remove related data if you seriously or repeatedly break these Terms, or where the law requires it. Where lawful and practical, we will tell you why, and you may ask the Grievance Officer to review the decision. Sections that by their nature should continue after termination do so.
 
-THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE." TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT.
+## 13. Disclaimer
 
-We do not warrant uninterrupted operation, error-free puzzles or scores, continued cloud availability, successful data backup or restoration, or suitability for a particular device or purpose.
+The App is provided "as is" and "as available." To the extent the law allows, we make no warranty that it will be uninterrupted or error-free, or that data can be recovered. This does not exclude any warranty, guarantee or remedy that cannot be excluded under Indian law.
 
-## 13. Limitation of liability
+## 14. Limitation of liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, WE WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES; LOST PROFITS; LOST DATA; LOST GAME PROGRESS; DEVICE DAMAGE; OR OTHER LOSSES ARISING FROM OR RELATED TO YOUR USE OF THE APP.
+To the extent the law allows, we are not liable for indirect, incidental or consequential loss, including lost profits or lost game progress. Our total liability for claims relating to the App is limited to the greater of the amount you paid for in-app purchases in the 12 months before the claim arose, or ₹500.
 
-OUR TOTAL LIABILITY FOR ANY CLAIM RELATED TO THE APP WILL NOT EXCEED THE AMOUNT YOU PAID US FOR THE APP OR IN-APP PURCHASES, IF ANY, DURING THE THREE MONTHS BEFORE THE EVENT GIVING RISE TO THE CLAIM. Some jurisdictions do not allow certain limitations, so these limitations apply only to the extent permitted by law.
+These limits do not apply to death or personal injury caused by negligence, fraud, wilful misconduct, a breach of our data protection obligations to the extent liability cannot be limited, or any other liability that the law does not allow us to limit.
 
-## 14. Indemnity
+## 15. Indemnity
 
-To the extent permitted by law, you agree to indemnify and hold us harmless from claims and expenses arising from your unlawful use of the App or your violation of these Terms.
-
-## 15. Termination
-
-You may stop using the App at any time. We may suspend or terminate access to online features if you materially violate these Terms, misuse the App or its services, or where required for legal or security reasons. The provisions that reasonably should survive termination, including ownership, disclaimers, limitations of liability, and dispute provisions, will survive.
+To the extent the law allows, you will compensate us for reasonable losses caused by your unlawful use of the App or your deliberate breach of these Terms.
 
 ## 16. Changes to these Terms
 
-We may revise these Terms by updating this page and the effective date. Material changes may require renewed in-App acceptance. Continued use after acceptance of a revised version constitutes acknowledgement of the revised Terms.
+We may revise these Terms. We will change the effective date and, for important changes, show a notice in the App and ask you to accept again. If you do not agree, stop using the App. We will remind users of these Terms and the Privacy Policy as the law requires.
 
-## 17. Governing law
+## 17. Governing law and disputes
 
-These Terms are governed by the laws of India, without regard to conflict-of-law rules, except where mandatory local consumer law provides otherwise. Any dispute that cannot be resolved informally may be brought in the courts of competent jurisdiction in India.
+Indian law governs these Terms. Please contact us first so we can try to resolve a dispute. Courts in [CITY, STATE], India have jurisdiction, without affecting your right to approach a consumer commission or other authority that the law allows.
 
-## 18. Contact
+## 18. General
 
-Questions or requests regarding these Terms: **pdarekar9623@gmail.com**
+If any part of these Terms is unenforceable, the rest continues. A delay in enforcing a right does not waive it. We are not responsible for delays caused by events outside our reasonable control. These Terms and the Privacy Policy are the whole agreement about the App. We may transfer this agreement to a successor that honours your rights under it.
+
+## 19. Contact and grievance redressal
+
+**Grievance Officer:** [GRIEVANCE OFFICER NAME]
+**Email:** pdarekar9623@gmail.com
+**Address:** [POSTAL ADDRESS]
+
+We acknowledge complaints within 24 hours. We resolve complaints about names or content within 7 days and other complaints within one month. For a complaint about an online social game, if we do not respond or you are not satisfied, you may appeal to the Online Gaming Authority of India within 30 days. You may also contact the National Consumer Helpline (1915). If a complaint concerns unlawful content and you are not satisfied, you may appeal to the Grievance Appellate Committee.
