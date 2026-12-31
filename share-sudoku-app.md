@@ -1,14 +1,12 @@
 # Download Sudoku
 
-Thank you for your interest! Choose your platform below to download the game and start playing.
+Thank you for your interest! Sudoku Game is on its way to Android.
 
-## [Get it on Google Play (Android)](YOUR_PLAY_STORE_LINK_HERE)
-
-## [Download on the App Store (iOS)](YOUR_APP_STORE_LINK_HERE)
+## Coming soon on Google Play (Android)
 
 ---
 
 ### About the Game
-Enjoy a structured world system with over 25 levels per world, designed to challenge your logic and improve your skills.
+Enjoy a structured world system with 25 levels per world, designed to challenge your logic and improve your skills.
 
-*If you were shared this link by a friend, simply click your store button above to install!*
+*If a friend shared this link with you, please check back soon.*
