@@ -48,7 +48,7 @@ If you switch on "Share anonymous usage data" (at first launch or in Settings), 
 
 - app launches, screens viewed and settings or link actions;
 - level starts, results, time, mistakes, stars and hint use;
-- shop activity, including product, price, currency, country and the Google Play purchase identifier;
+- shop activity, including product, price, currency, country and the Google Play order ID;
 - errors and crash reports, including the current screen and level;
 - device model, operating system, app version, performance measurements and approximate location derived by Google from your IP address; and
 - the random player ID.
